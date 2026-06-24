@@ -90,9 +90,9 @@ When choosing an API aggregation platform, check:
 
 ## Related Repositories
 
-- Examples: https://github.com/modelportglobal/modelport-examples
-- Gateway list: https://github.com/modelportglobal/awesome-ai-api-gateway
-- API router concepts: https://github.com/modelportglobal/openai-compatible-api-router
+- Examples: https://github.com/937bb/modelport-examples
+- Gateway list: https://github.com/937bb/awesome-ai-api-gateway
+- API router concepts: https://github.com/937bb/openai-compatible-api-router
 
 ## Responsible Use
 
