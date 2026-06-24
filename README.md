@@ -10,6 +10,17 @@ ModelPort Global is an AI API aggregation platform. It helps developers and team
 
 The goal is simple: keep your application integration stable while giving your team more flexibility across models, providers, routing rules, and cost controls.
 
+## Model Coverage
+
+ModelPort Global focuses on unified access across domestic Chinese model families and global model families.
+
+| Category | Examples |
+| --- | --- |
+| Domestic models | DeepSeek, Qwen, GLM |
+| Global models | Claude, GPT |
+
+Actual model availability depends on your account, routing configuration, and upstream provider access.
+
 ## Core Capabilities
 
 - Unified API access for multiple model providers
@@ -86,4 +97,3 @@ When choosing an API aggregation platform, check:
 ## Responsible Use
 
 Only connect API keys, model providers, and workloads that you are authorized to use. Respect upstream provider terms, rate limits, and applicable policies.
-
